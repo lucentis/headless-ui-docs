@@ -2,14 +2,24 @@
 layout: home
 
 hero:
-  name: VitePress
-  text: Vite & Vue powered static site generator.
-  tagline: Simple, powerful, and performant. Meet the modern SSG framework you've always wanted.
+  name: Lucentis Headless UI
+  text: Composable APIs for Vue
+  tagline: Build accessible interfaces with flexible composables or ready-to-use components.
   actions:
     - theme: brand
       text: Get Started
-      link: /example
+      link: /getting-started/introduction
     - theme: alt
-      text: View on GitHub
-      link: https://github.com/vuejs/vitepress
+      text: Explore Components
+      link: /components/
+
+features:
+  - title: Core
+    details: Composable APIs that give you control over behavior, state, and interactions. Use them directly or build your own components.
+
+  - title: Components
+    details: Ready-to-use Vue components built on top of Core, with accessible behavior and a flexible API.
+
+  - title: Flexible by design
+    details: Choose the level of abstraction that fits your project. Start with a composable and add your own presentation, or use a complete component.
 ---
